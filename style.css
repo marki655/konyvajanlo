@@ -15,7 +15,7 @@ body{
     background-color: #ECA;
     border: solid #432 1px;
     margin: 0px 20px 20px 20px;
-    /* box-shadow: offset-x offset-y blur-radius spread-radius color; megnezni interneten meg h hogy mukodik */
+    box-shadow: 5px 5px 10px #432;
 }
 
 .borito{
@@ -27,7 +27,7 @@ body{
 
 .h2{
     margin-left: 140px;
-    font-size:large;
+    font-size: large;
 }
 
 .h2nagy{
@@ -40,4 +40,12 @@ p{
     margin-left: 20px;
     text-align: justify;
     margin-right: 20px;
+}
+
+#asszer{
+    margin-top: 10px;
+}
+
+.cim{
+    text-align: center;
 }
